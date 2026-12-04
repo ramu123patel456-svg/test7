@@ -1,0 +1,1 @@
+Optional local asset packs folder. You may place CC0 Kenney models here after downloading them from their official pages. This ZIP does not include the optional packs; the main scene runs with its bundled local castle model and procedural Three.js environment.

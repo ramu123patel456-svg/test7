@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="theme-color" content="#080516"/><meta name="description" content="PYAAR.EXE — A Digital Universe Created for Payal."/>
+  <title>PYAAR.EXE — Payal's Digital Universe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="bootScreen" class="boot-screen" aria-label="Loading PYAAR.EXE">
+    <div class="boot-core"><div class="boot-heart"></div><p class="boot-brand">PYAAR.EXE</p><p class="boot-caption">A DIGITAL UNIVERSE CREATED FOR PAYAL</p><div class="boot-track"><i id="bootProgress"></i></div><small id="bootStatus">Preparing your universe…</small><button id="skipIntro" class="skip-intro" type="button">Skip intro</button></div>
+  </div>
+  <div id="app" class="app-shell" aria-hidden="true">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="PYAAR.EXE home"><span class="brand-heart">♡</span><span><strong>PYAAR.EXE</strong><small>A Digital Universe Created for Payal</small></span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#home"><span class="nav-symbol">⌂</span> Home</a>
+        <a class="nav-link" href="#memories"><span class="nav-symbol">▧</span> Memories</a>
+        <a class="nav-link" href="#letter"><span class="nav-symbol">✉</span> Letter</a>
+        <a class="nav-link" href="#surprise"><span class="nav-symbol">◇</span> Surprise</a>
+        <a class="nav-link" href="#about"><span class="nav-symbol">✧</span> About</a>
+      </nav>
+      <div class="top-actions"><button id="soundToggle" class="sound-toggle" type="button" aria-pressed="false">SOUND <span>OFF</span></button><button id="settingsToggle" class="settings-toggle" type="button" aria-label="Toggle reduced glow">◐</button><button id="menuToggle" class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button></div>
+    </header>
+    <main>
+      <section id="home" class="hero">
+        <div class="universe-renderer" aria-hidden="true"></div><div class="moon" aria-hidden="true"></div>
+        <div class="hero-copy"><p class="eyebrow">A universe made with care</p><h1>Just for You <span>♡</span></h1><p class="subtitle">A Little Piece of My Heart, Made Just for You.</p><div class="heart-divider"><span></span>♡<span></span></div></div>
+        <div class="portal-hint">A WORLD OF LITTLE WONDERS</div>
+        <button id="enterButton" class="enter-button" type="button"><span class="button-orbit"></span> Enter Our Universe <b>→</b></button>
+        <p class="scroll-hint">SCROLL TO EXPLORE</p><div class="status-pill"><i></i><span>Connecting to this universe…</span></div><div class="made-for">MADE WITH CARE<br><b>FOR PAYAL</b></div>
+      </section>
+      <section id="memories" class="content-section memories-section"><div class="section-head"><p class="section-kicker">A garden of moments</p><h2>Memory Garden</h2><p class="section-copy">A little gallery for photos and moments you choose to add.</p></div><div id="memoryGrid" class="memory-grid"></div><p class="privacy-note">These are replaceable placeholders. Add only photos and captions you have permission to share.</p></section>
+      <section id="letter" class="content-section letter-section"><div class="section-head"><p class="section-kicker">A note from the heart</p><h2>Letter Room</h2><p class="section-copy">A quiet little space for words worth keeping.</p></div><article class="letter-card"><div class="letter-seal">P</div><div class="letter-rule"></div><p id="letterText" class="letter-copy"></p><div class="letter-signoff">With appreciation <span>♡</span></div></article></section>
+      <section id="surprise" class="content-section surprise-section"><div class="section-head"><p class="section-kicker">A little moment of wonder</p><h2>Surprise Room</h2><p class="section-copy">There is something cheerful waiting inside.</p></div><button id="giftButton" class="gift-button" type="button" aria-expanded="false"><span class="gift-visual"><i></i><b></b></span><span class="gift-label">OPEN THE SURPRISE</span></button><p id="surpriseMessage" class="surprise-message" aria-live="polite">Whenever you're ready.</p><canvas id="confettiCanvas" aria-hidden="true"></canvas></section>
+      <section id="about" class="content-section about-section"><div class="about-orb"></div><p class="section-kicker">The end is just another beginning</p><h2>Thank you for being you... <span>♡</span></h2><p class="section-copy">May your days be full of little things that make you happy.</p><p class="signature">Made with <span>♥</span> For Payal</p></section>
+    </main>
+    <footer><span>PYAAR.EXE</span><i></i>A DIGITAL UNIVERSE CREATED FOR PAYAL</footer>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body></html>

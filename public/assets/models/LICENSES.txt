@@ -1,0 +1,10 @@
+PYAAR.EXE bundled model notes
+
+castle-fallback.glb: custom-generated low-poly fallback mesh included with this project.
+
+Optional source asset packs (not bundled in this ZIP):
+- Kenney Castle Kit: https://kenney.nl/assets/castle-kit — listed by Kenney as CC0.
+- Kenney Nature Kit: https://kenney.nl/assets/nature-kit — listed by Kenney as CC0.
+- Kenney Platformer Kit: https://kenney.nl/assets/platformer-kit — listed by Kenney as CC0.
+
+These optional packs are not included in this build. Add downloaded and extracted models under public/assets/kenney/ before referencing them in the scene. Check the included license file from each downloaded pack when redistributing.

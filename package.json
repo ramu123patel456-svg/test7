@@ -1,0 +1,26 @@
+{
+  "name": "pyaar-exe",
+  "version": "4.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PYAAR.EXE \u2014 Phase 4: private access and security",
+  "scripts": {
+    "dev": "node --watch server/server.js",
+    "build": "vite build",
+    "start": "node server/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1",
+    "socket.io-client": "^4.8.1",
+    "three": "^0.172.0",
+    "gsap": "^3.12.7",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.1.0"
+  }
+}
